@@ -9,8 +9,6 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ![image](./Pasted%20image%2020230131191554.png)
 
-![image](./Pasted image 20230131191554.png)
-
 - **Model Selection** - allows to select the .ckpt / .safetensors model to be used for image generation.
 - **Refresh** - refreshes the models. *Note*: this will extract all loaded models in AUTOMATIC1111, if you want to add a new model, first refresh AUTOMATIC1111.
 - **L2S (Layer to selection)** - convenience function to move the content of the currently selected layer into the photoshop selection.
@@ -22,7 +20,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ### txt2img
 
-![[Pasted image 20230131192430.png]]
+![image](./Pasted%image%20230131192430.png)
 
 - **Images**: number of images to be generated in a single generation session
 - **Steps**: number of steps
