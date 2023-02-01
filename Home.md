@@ -20,7 +20,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ### txt2img
 
-![image](./Pasted%image%20230131192430.png)
+![image](./Pasted%20image%2020230131192430.png)
 
 - **Images**: number of images to be generated in a single generation session
 - **Steps**: number of steps
