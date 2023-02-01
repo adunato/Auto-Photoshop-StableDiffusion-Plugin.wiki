@@ -7,7 +7,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ## Stable Diffusion UI Tab
 
-![image](../blob/master/documentation/Pasted%20image%2020230131191554.png)
+![image](/blob/master/documentation/Pasted%20image%2020230131191554.png)
 
 ![image](./Pasted image 20230131191554.png)
 
