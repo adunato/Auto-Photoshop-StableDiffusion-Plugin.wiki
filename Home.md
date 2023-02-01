@@ -7,7 +7,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ## Stable Diffusion UI Tab
 
-![image](./Pasted%20image%2020230131191554.png)
+![[Pasted image 2023013119155.png]]
 
 - **Model Selection** - allows to select the .ckpt / .safetensors model to be used for image generation.
 - **Refresh** - refreshes the models. *Note*: this will extract all loaded models in AUTOMATIC1111, if you want to add a new model, first refresh AUTOMATIC1111.
