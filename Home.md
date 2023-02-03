@@ -7,7 +7,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ## Stable Diffusion UI Tab
 
-![[Pasted image 20230131191554.png]]
+[[Pasted image 20230131191554.png]]
 
 - **Model Selection** - allows to select the .ckpt / .safetensors model to be used for image generation.
 - **Refresh** - refreshes the models. *Note*: this will extract all loaded models in AUTOMATIC1111, if you want to add a new model, first refresh AUTOMATIC1111.
@@ -20,7 +20,7 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 ### txt2img
 
-![[Pasted image 20230131192430.png]]
+[[Pasted image 20230131192430.png]]
 
 - **Images**: number of images to be generated in a single generation session
 - **Steps**: number of steps
@@ -37,13 +37,13 @@ This guide explains the Auto Photoshop UI and its main features, it doesn't go i
 
 **Hi Res Fix**
 
-![[Pasted image 20230131195947.png]]
+[[Pasted image 20230131195947.png]]
 
-When Hi Res is checked, a number of parameters become avaiable including Upscaler model to be used, output dimensions and denoising strength. This is just an interface into the AUTOMATIC1111 functionality described [here](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#hires-fix).
+When Hi Res is checked, a number of parameters become available including Upscaler model to be used, output dimensions, and denoising strength. This is just an interface into the AUTOMATIC1111 functionality described [here](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#hires-fix).
 
 ### img2img
 
-![[Pasted image 20230131200253.png]]
+[[Pasted image 20230131200253.png]]
 
 - **Image**: shows the current image used as img2img base.
 - **Denoising Strength**: how much Stable Diffusion should be influenced by the image, 0 = output is same as image, 1 = completely different image.
@@ -51,13 +51,13 @@ When Hi Res is checked, a number of parameters become avaiable including Upscale
 
 ### inpaint
 
-![[Pasted image 20230131201122.png]]
+[[Pasted image 20230131201122.png]]
 
 - **Image / Mask**: show image and mask used for the inpaint process
 - **Denoising Strength**: similar to img2img however it behaves differently depending on Mask Content context.
 - **Mask Blur**: how much to blur the mask before processing it in pixels
 - **Mask Expansion**: how much the mask should expand to create a more blended output image
-- Mask Content Fill: fill it with colors of the image
+- Mask Content Fill: fill it with the colors of the image
 - Mask Content original: keep whatever was there originally
 - Mask Content latent noise: fill it with latent space noise
 - Mask Content latent nothing: fill it with latent space zeros
@@ -66,7 +66,7 @@ When Hi Res is checked, a number of parameters become avaiable including Upscale
 
 ### outpaint
 
-UI and its functionality are same as inpaint.
+UI and its functionality are the same as inpaint.
 
 
 
@@ -78,33 +78,33 @@ UI and its functionality are same as inpaint.
 
 Tab to manage the images generated in the current session.
 
-![[Pasted image 20230131202255.png]]
+[[Pasted image 20230131202255.png]]
 
 - Set Mask: manually sets the currently selected mask
 - Set Init Image: manually sets the currently selected image
 - Generate More: adds more generated images to the current session
 - Selection Area: selects the boundaries of the currently selected image in the viewer
-- ![[Pasted image 20230131202517.png]] Keep all images generated in the current session
-- ![[Pasted image 20230131202539.png]] Discard all images generated in the current session
-- ![[Pasted image 20230131202558.png]] Keep only the selected image in the viewer
-- ![[Pasted image 20230131202638.png]] Discard the selected image in the viewer
+- [[Pasted image 20230131202517.png]] Keep all images generated in the current session
+- [[Pasted image 20230131202539.png]] Discard all images generated in the current session
+- [[Pasted image 20230131202558.png]] Keep only the selected image in the viewer
+- [[Pasted image 20230131202638.png]] Discard the selected image in the viewer
 
 ## History
 
-![[Pasted image 20230201161508.png]]
+[[Pasted image 20230201161508.png]]
 
 - **Load Previous Generations**: loads the images generated within this Photoshop file.
-- ![[Pasted image 20230201161716.png]] hovering on the image loaded from history will allow bringing the image back into the Photoshop Layer stack
-- Clicking on the image will load the pluging settings for the image generation (seed and image generation configuration)
+- [[Pasted image 20230201161716.png]] hovering on the image loaded from history will allow bringing the image back into the Photoshop Layer stack
+- Clicking on the image will load the plugin settings for the image generation (seed and image generation configuration)
 - **Image Search**: loads a set of images from the internet, clicking on any of the images will load them into the layer stack.
 
 ## Prompts Library
 
-![[Pasted image 20230201161938.png]]
+[[Pasted image 20230201161938.png]]
 
 - For this to work a file will need to be created in the following location: Auto-Photoshop-StableDiffusion-Plugin\\server\\python_server\\prompt_shortcut.json
 - **Load / Save**: Once the file is present, values can be loaded and saved onto the file.
-- **Key / Value / Add top Prompt Shortcut**: allows to change / add values to the existing json file.
+- **Key / Value / Add top Prompt Shortcut**: allows to change/add values to the existing json file.
 - **Refresh Menu**: will load all values from the json, allowing the user to make changes to the value.
 
 ## Horde
@@ -113,4 +113,4 @@ Coming Soon
 
 ## Settings 
 
-![[Pasted image 20230201163236.png]]
+[[Pasted image 20230201163236.png]]
